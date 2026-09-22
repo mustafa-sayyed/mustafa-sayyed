@@ -1,24 +1,48 @@
-# Hi there, I'm Mustafa 👋
+# Hi there, I'm Mustafa
 
 ### Full Stack Developer from India
 
 I build products that solve real-world problems.
-I enjoy building scalable web applications, backend systems, and AI-powered tools. I love understanding how things work under the hood and continuously learning new technologies.
+I enjoy building scalable web applications, backend systems, and AI-powered tools.
 
 ---
 
-##  Building [getissues.tech](https://getissues.tech)
+## Building [OpenMaintainer](https://openmaintainer.mustafasayyed.dev)
 
-**GetIssues** is an AI-powered platform where AI agents search issues on behalf of the user based on skills and preferences.
+**[OpenMaintainer](https://openmaintainer.mustafasayyed.dev)** is an autonomous maintainer assistant designed to help open-source maintainers automate repetitive repository tasks.
+
+It uses a team of specialized agents, governed by a **policy engine**, to handle common maintainer workflows while keeping maintainers in control.
+
+**What it can do**
+
+* Issue and pull request management
+* Auto-label issues and pull requests
+* Automatically triage issues
+* Handle Dependabot pull requests
+* Answer common contributor questions
+
+**Project**: https://openmaintainer.mustafasayyed.dev/
+
+**Repo** https://github.com/mustafa-sayyed/OpenMaintainer
+
+---
+
+## Building [getissues.tech](https://getissues.tech)
+
+**[getissues.tech](https://getissues.tech)** is an AI-powered platform where AI agents search GitHub issues on behalf of OSS contributors based on their skills and preferences.
+
+Instead of manually searching through thousands of repositories and issues, GetIssues uses autonomous agents and semantic search to help developers discover issues they are actually interested in contributing to.
 
 **Features**
-* 🔍 AI Agents autonomously find issues for you
-* 🤖 Agentic Workflows that run the agents
-* 🎯 Smenatically search issues
 
-**Features that are coming soon**
-- 📥 **Delivered to your Notion** — matched issues sync straight to your Notion database with score, labels, and repo context
-- 🏆 **Campaign Modes** — dedicated issue search for Hacktoberfest, GSoC, LFX, and GSSoC tracks
-- 👀 **Semantic Repo Watching** — follow repos that match your interests without irrelevant noise
+* AI agents autonomously find relevant issues
+* Agentic workflows automate the issue discovery process
+* Semantic search matches issues based on meaning, skills, and interests
 
-Check out here: https://getissues.tech
+**Website**: https://getissues.tech
+
+---
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=mustafa-sayyed&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+</p>

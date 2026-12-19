@@ -7,9 +7,9 @@ I enjoy building scalable web applications, backend systems, and AI-powered tool
 
 ---
 
-## Building [OpenMaintainer](https://openmaintainer.mustafasayyed.dev)
+## Building [OpenMaintainer](https://openmaintainer.mustafasayyed.tech)
 
-**[OpenMaintainer](https://openmaintainer.mustafasayyed.dev)** is an autonomous maintainer assistant designed to help open-source maintainers automate repetitive repository tasks.
+**[OpenMaintainer](https://openmaintainer.mustafasayyed.tech)** is an autonomous maintainer assistant designed to help open-source maintainers automate repetitive repository tasks.
 
 It uses a team of specialized agents, governed by a **policy engine**, to handle common maintainer workflows while keeping maintainers in control.
 
@@ -21,7 +21,7 @@ It uses a team of specialized agents, governed by a **policy engine**, to handle
 * Handle Dependabot pull requests
 * Answer common contributor questions
 
-**Project**: https://openmaintainer.mustafasayyed.dev/
+**Project**: https://openmaintainer.mustafasayyed.tech/
 
 **Repo** https://github.com/mustafa-sayyed/OpenMaintainer
 
